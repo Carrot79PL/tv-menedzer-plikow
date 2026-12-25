@@ -1,0 +1,47 @@
+@font-face{font-family:Inter;src:url(fonts/Inter.ttf);font-weight:100 900}
+html,body{margin:0;height:100%;overflow:hidden;background:#2a2a2e;font-family:Inter,sans-serif}
+#view{position:absolute;inset:0;overflow:auto;scrollbar-width:none}
+#view::-webkit-scrollbar{display:none}
+#page{transform-origin:0 0}
+#msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#ddd;font-size:18px;line-height:1.5;padding:0 120px;white-space:pre-line}
+#msg:empty{display:none}
+.docx-wrapper{background:none!important;padding:16px 0!important}
+.docx-wrapper>section.docx{box-shadow:0 4px 18px #0008!important;margin-bottom:18px!important}
+.paper{background:#fff;color:#1d1d1f;width:602px;min-height:900px;margin:16px auto;padding:72px 96px;box-shadow:0 4px 18px #0008;font:15px/1.5 "Calibri",Inter,sans-serif;overflow-wrap:anywhere}
+.paper p{margin:0 0 8px;white-space:pre-wrap;tab-size:32px}.paper img{max-width:100%;height:auto}
+.paper table{border-collapse:collapse;margin:8px 0;max-width:100%}.paper td,.paper th{border:1px solid #bbb;padding:3px 7px;vertical-align:top}
+.paper td p{margin:0}.note{color:#777;font:12px Inter;border-bottom:1px solid #ddd;padding-bottom:8px;margin-bottom:18px}
+.slide{background:#fff;color:#1d1d1f;width:820px;min-height:420px;box-sizing:border-box;margin:16px auto;padding:36px 48px;font:20px/1.4 "Calibri",Inter,sans-serif;box-shadow:0 4px 18px #0008;white-space:pre-wrap}
+.slide small{color:#888;font:12px Inter;display:block;margin-bottom:12px}.slide img{max-width:100%;max-height:300px}
+body.sheet{background:#fff}body.sheet #view{bottom:34px}
+table.xl{border-collapse:separate;border-spacing:0;font:14px "Calibri",Inter,sans-serif;color:#1d1d1f;background:#fff}
+.xl td,.xl th{border-right:1px solid #dcdcdf;border-bottom:1px solid #dcdcdf;padding:3px 7px;white-space:pre;max-width:420px;overflow:hidden;text-overflow:ellipsis;height:18px}
+.xl th{background:#f3f3f5;color:#777;font:12px Inter;position:sticky;text-align:center}.xl thead th{top:0;z-index:2}.xl tbody th{left:0;z-index:1}.xl thead th:first-child{left:0;z-index:3}
+.xl td.n{text-align:right}
+#tabs{display:none;position:absolute;left:0;right:0;bottom:0;height:34px;background:#ececef;border-top:1px solid #ccc;align-items:center;gap:6px;padding:0 12px;box-sizing:border-box;font-size:13px;color:#444;white-space:nowrap;overflow:hidden}
+body.sheet #tabs{display:flex}#tabs span{padding:4px 12px;border-radius:6px}#tabs .on{background:#0a6cff;color:#fff}
+body.show #view{overflow:hidden}
+@font-face{font-family:"Calibri";src:url(fonts/Carlito-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"Calibri";src:url(fonts/Carlito-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Calibri";src:url(fonts/Carlito-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Calibri";src:url(fonts/Carlito-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:"Carlito";src:url(fonts/Carlito-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"Carlito";src:url(fonts/Carlito-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Carlito";src:url(fonts/Carlito-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Carlito";src:url(fonts/Carlito-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:"Times New Roman";src:url(fonts/Tinos-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"Times New Roman";src:url(fonts/Tinos-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Times New Roman";src:url(fonts/Tinos-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Times New Roman";src:url(fonts/Tinos-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:"Cambria";src:url(fonts/Tinos-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"Cambria";src:url(fonts/Tinos-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Cambria";src:url(fonts/Tinos-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Cambria";src:url(fonts/Tinos-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:"Times";src:url(fonts/Tinos-Regular.ttf);font-weight:400;font-style:normal}
+@font-face{font-family:"Times";src:url(fonts/Tinos-Bold.ttf);font-weight:700;font-style:normal}
+@font-face{font-family:"Times";src:url(fonts/Tinos-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Times";src:url(fonts/Tinos-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:"Arial";src:url(fonts/Arimo.ttf);font-weight:400 700}
+@font-face{font-family:"Arial";src:url(fonts/Arimo-Italic.ttf);font-weight:400 700;font-style:italic}
+@font-face{font-family:"Helvetica";src:url(fonts/Arimo.ttf);font-weight:400 700}
+@font-face{font-family:"Helvetica";src:url(fonts/Arimo-Italic.ttf);font-weight:400 700;font-style:italic}
